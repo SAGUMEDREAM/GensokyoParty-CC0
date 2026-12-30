@@ -1,0 +1,21 @@
+{
+  "version": "v06-local01",
+  "properties": [
+    {"node":"01","region":"human-village","name":"商业街","price":160,"rent":30},
+    {"node":"02","region":"human-village","name":"寺子屋","price":120,"rent":20},
+    {"node":"04","region":"magic-forest","name":"雾雨魔法店","price":180,"rent":35},
+    {"node":"05","region":"magic-forest","name":"香霖堂","price":160,"rent":30},
+    {"node":"07","region":"scarlet-mansion","name":"红魔馆庭院","price":220,"rent":40},
+    {"node":"08","region":"scarlet-mansion","name":"大图书馆","price":260,"rent":50},
+    {"node":"10","region":"youkai-mountain","name":"河童工坊","price":200,"rent":40},
+    {"node":"11","region":"youkai-mountain","name":"守矢参道","price":240,"rent":45},
+    {"node":"13","region":"bamboo-forest","name":"竹林小径","price":140,"rent":25},
+    {"node":"14","region":"bamboo-forest","name":"永远亭药房","price":220,"rent":40},
+    {"node":"16","region":"old-hell","name":"旧都集市","price":200,"rent":40},
+    {"node":"17","region":"old-hell","name":"地灵殿前庭","price":280,"rent":55},
+    {"node":"19","region":"netherworld","name":"冥界入口","price":240,"rent":45},
+    {"node":"20","region":"netherworld","name":"白玉楼庭院","price":320,"rent":60},
+    {"node":"21","region":"myouren-temple","name":"寺院市集","price":160,"rent":30},
+    {"node":"22","region":"myouren-temple","name":"寺院参道","price":180,"rent":35}
+  ]
+}

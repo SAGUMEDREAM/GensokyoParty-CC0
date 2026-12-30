@@ -1,0 +1,6 @@
+const {chromium}=require('D:/BtSoft/pm2/18.6.0/node_modules/@playwright/cli/node_modules/playwright');
+const fs=require('fs'),assert=require('assert/strict');
+(async()=>{const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--disable-gpu']});
+const codes=fs.readFileSync(process.env.USERPROFILE + '/AppData/LocalLow/DefaultCompany/GensokyoParty/stage-seat-codes.txt','utf8').match(/[A-F0-9]{8}/g);
+const pages=[];for(let i=0;i<2;i++){const ctx=await browser.newContext({viewport:{width:360,height:640}});const p=await ctx.newPage();pages.push(p);await p.goto('http://127.0.0.1:8181/');await p.locator('#code').fill(codes[i]);await p.locator('#join').click();await p.locator('#game').waitFor({state:'visible'});await p.getByRole('button',{name:'准备',exact:true}).click();await p.screenshot({path:`planning/evidence/StageV21/checkpoint-seat-${i}.png`,fullPage:true});}
+assert.match(await pages[0].locator('#identity').textContent(),/A 席/);assert.match(await pages[1].locator('#identity').textContent(),/B 席/);console.log('Two isolated real browsers claimed and ready against Unity PASS');await browser.close();})().catch(e=>{console.error(e);process.exit(1)});

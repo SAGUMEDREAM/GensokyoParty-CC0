@@ -1,0 +1,19 @@
+{
+  "name": "com.gensokyo.gamecore",
+  "version": "0.1.0",
+  "displayName": "Gensokyo Party Game Core",
+  "description": "Shared deterministic core and a procedural board authoring sample for M0.",
+  "unity": "6000.3",
+  "license": "CC0-1.0",
+  "dependencies": {
+    "com.unity.inputsystem": "1.20.1",
+    "com.unity.ugui": "2.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "M0 Graybox",
+      "description": "Editor generator for a 3D board and six transparent procedural sprite placeholders.",
+      "path": "Samples~/Graybox"
+    }
+  ]
+}

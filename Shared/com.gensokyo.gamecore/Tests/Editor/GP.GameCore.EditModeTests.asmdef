@@ -1,0 +1,7 @@
+{
+  "name": "GP.GameCore.EditModeTests",
+  "references": ["GP.Domain", "GP.Contracts", "GP.Session", "GP.BoardAuthoring.Editor"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

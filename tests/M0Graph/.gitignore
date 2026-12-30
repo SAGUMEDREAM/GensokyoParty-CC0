@@ -1,0 +1,4 @@
+**/bin/
+**/obj/
+!/M0Graph.csproj
+!/Domain/GP.Domain.csproj

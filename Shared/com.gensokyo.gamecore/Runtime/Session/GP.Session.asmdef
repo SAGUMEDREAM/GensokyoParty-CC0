@@ -1,0 +1,5 @@
+{
+  "name": "GP.Session",
+  "references": ["GP.Domain", "GP.Contracts"],
+  "noEngineReferences": true
+}

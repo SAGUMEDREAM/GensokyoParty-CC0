@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('Shared/com.gensokyo.gamecore/Runtime/Play01/Play01Game.cs');s=p.read_text(encoding='utf-8-sig').replace('line.sharedMaterial=Material(', 'if(Map02){line.alignment=LineAlignment.TransformZ;line.transform.rotation=Quaternion.Euler(90,0,0);}\n                line.sharedMaterial=Material(');p.write_text(s,encoding='utf-8')
+p=Path('Shared/com.gensokyo.gamecore/Runtime/Play01/Play01Map02.cs');s=p.read_text(encoding='utf-8-sig').replace('1335,15,140,48','1335,15,140,60').replace('1335,72,140,48','1335,82,140,60').replace('40+i*.5f','36+i*.5f').replace('new Vector3(2,.12f,39)','new Vector3(2,.12f,35)');p.write_text(s,encoding='utf-8')

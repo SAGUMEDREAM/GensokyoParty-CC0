@@ -1,0 +1,189 @@
+{
+  "algorithm": "hmac256-counter-v1",
+  "seed": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "raw": [
+    {
+      "counter": 0,
+      "message": "0000000000000000",
+      "digest": "9f0cd9b94097fe4929918d2b8942b34439574261a35dc50163f06c67d4e48899",
+      "word": 2668419513
+    },
+    {
+      "counter": 1,
+      "message": "0000000000000001",
+      "digest": "c432e059c378eef7fe2f1181a4050836f51e0856fd74937be81784fa0efa7a1c",
+      "word": 3291668569
+    },
+    {
+      "counter": 2,
+      "message": "0000000000000002",
+      "digest": "f92ad613cd014c7449fcc5d4ce98ad02ee7daacc11bbfcc17bc58e0bbcb76e5d",
+      "word": 4180334099
+    },
+    {
+      "counter": 3,
+      "message": "0000000000000003",
+      "digest": "96cee9f29e43c395c608a454b854da2b6370da6b1dae3e85a0248aaa2f7771cc",
+      "word": 2530142706
+    },
+    {
+      "counter": 254,
+      "message": "00000000000000fe",
+      "digest": "af79f27cd43b8ad79db411f7be6167f24306b4dec22435f028fae3fd247a00c9",
+      "word": 2944004732
+    },
+    {
+      "counter": 255,
+      "message": "00000000000000ff",
+      "digest": "cb7fb34be94ced5cb025dda0363174816dfe3bf61adf146783beda15c3406275",
+      "word": 3414143819
+    },
+    {
+      "counter": 256,
+      "message": "0000000000000100",
+      "digest": "cdfabd481b2def749b06e4235dd07276f05f3746b6573a88c69791bbdcf6d9ad",
+      "word": 3455761736
+    },
+    {
+      "counter": 72623859790382856,
+      "message": "0102030405060708",
+      "digest": "5ea9633fb4bd1788197520638af1f7a6f31ebe0ab983ff0f1f20db34c8b804b0",
+      "word": 1588159295
+    },
+    {
+      "counter": 18446744073709551614,
+      "message": "fffffffffffffffe",
+      "digest": "c9bfde4926d8250b049999bf7a2e00771f14ffbefc86067c9e5143ecad1d37a2",
+      "word": 3384794697
+    }
+  ],
+  "dice": [
+    {
+      "value": 4,
+      "nextCounter": 1
+    },
+    {
+      "value": 2,
+      "nextCounter": 2
+    },
+    {
+      "value": 6,
+      "nextCounter": 3
+    },
+    {
+      "value": 1,
+      "nextCounter": 4
+    },
+    {
+      "value": 3,
+      "nextCounter": 5
+    },
+    {
+      "value": 6,
+      "nextCounter": 6
+    },
+    {
+      "value": 2,
+      "nextCounter": 7
+    },
+    {
+      "value": 5,
+      "nextCounter": 8
+    },
+    {
+      "value": 3,
+      "nextCounter": 9
+    },
+    {
+      "value": 5,
+      "nextCounter": 10
+    }
+  ],
+  "bounded": [
+    {
+      "counter": 0,
+      "bound": 1,
+      "limit": 4294967296,
+      "samples": [
+        {
+          "counter": 0,
+          "message": "0000000000000000",
+          "digest": "9f0cd9b94097fe4929918d2b8942b34439574261a35dc50163f06c67d4e48899",
+          "word": 2668419513
+        }
+      ],
+      "value": 0,
+      "nextCounter": 1
+    },
+    {
+      "counter": 0,
+      "bound": 4294967296,
+      "limit": 4294967296,
+      "samples": [
+        {
+          "counter": 0,
+          "message": "0000000000000000",
+          "digest": "9f0cd9b94097fe4929918d2b8942b34439574261a35dc50163f06c67d4e48899",
+          "word": 2668419513
+        }
+      ],
+      "value": 2668419513,
+      "nextCounter": 1
+    },
+    {
+      "counter": 0,
+      "bound": 2147483649,
+      "limit": 2147483649,
+      "samples": [
+        {
+          "counter": 0,
+          "message": "0000000000000000",
+          "digest": "9f0cd9b94097fe4929918d2b8942b34439574261a35dc50163f06c67d4e48899",
+          "word": 2668419513
+        },
+        {
+          "counter": 1,
+          "message": "0000000000000001",
+          "digest": "c432e059c378eef7fe2f1181a4050836f51e0856fd74937be81784fa0efa7a1c",
+          "word": 3291668569
+        },
+        {
+          "counter": 2,
+          "message": "0000000000000002",
+          "digest": "f92ad613cd014c7449fcc5d4ce98ad02ee7daacc11bbfcc17bc58e0bbcb76e5d",
+          "word": 4180334099
+        },
+        {
+          "counter": 3,
+          "message": "0000000000000003",
+          "digest": "96cee9f29e43c395c608a454b854da2b6370da6b1dae3e85a0248aaa2f7771cc",
+          "word": 2530142706
+        },
+        {
+          "counter": 4,
+          "message": "0000000000000004",
+          "digest": "f823bd2efff24cd50d8f36aaead1e199885ffe876d2e6404856b57f60a0d8ad9",
+          "word": 4163091758
+        },
+        {
+          "counter": 5,
+          "message": "0000000000000005",
+          "digest": "1d38b971592b55805513013616251d3c4013d27a3ff9178904f477c81253b1f0",
+          "word": 490256753
+        }
+      ],
+      "value": 490256753,
+      "nextCounter": 6
+    }
+  ],
+  "rejectionAtExhaustion": {
+    "seed": "0202020202020202020202020202020202020202020202020202020202020202",
+    "bound": 2147483649,
+    "sample": {
+      "counter": 18446744073709551614,
+      "message": "fffffffffffffffe",
+      "digest": "b5a9832c30a4f5ae45497f42f5e902fe0c66f7763df79c5dc4bb070daa54811f",
+      "word": 3047785260
+    }
+  }
+}

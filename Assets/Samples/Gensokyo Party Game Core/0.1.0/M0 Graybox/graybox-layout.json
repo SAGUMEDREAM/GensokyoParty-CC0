@@ -1,0 +1,20 @@
+{
+  "regions": [
+    {"id":"human-village","nodes":["01","02"],"x":-4,"z":-3.3,"props":4,"color":"#C98B50"},
+    {"id":"magic-forest","nodes":["04","05"],"x":3,"z":-3.6,"props":4,"color":"#507945"},
+    {"id":"scarlet-mansion","nodes":["07","08"],"x":3.8,"z":-0.7,"props":4,"color":"#BF6556"},
+    {"id":"youkai-mountain","nodes":["10","11"],"x":3.7,"z":3.2,"props":4,"color":"#758C99"},
+    {"id":"bamboo-forest","nodes":["13","14"],"x":0.5,"z":3.8,"props":4,"color":"#557D68"},
+    {"id":"old-hell","nodes":["16","17"],"x":-3.6,"z":3.3,"props":4,"color":"#A27158"},
+    {"id":"netherworld","nodes":["19","20"],"x":-3.7,"z":0.9,"props":3,"color":"#876F9E"},
+    {"id":"myouren-temple","nodes":["21","22"],"x":-3.6,"z":-1.1,"props":3,"color":"#B69C58"}
+  ],
+  "seats": [
+    {"id":"seat-1","color":"#E5665E"},
+    {"id":"seat-2","color":"#D6AC54"},
+    {"id":"seat-3","color":"#758AD0"},
+    {"id":"seat-4","color":"#53B4A0"},
+    {"id":"seat-5","color":"#A079CB"},
+    {"id":"seat-6","color":"#E18EAF"}
+  ]
+}

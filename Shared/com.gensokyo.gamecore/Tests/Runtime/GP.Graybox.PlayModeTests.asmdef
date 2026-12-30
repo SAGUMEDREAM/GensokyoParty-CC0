@@ -1,0 +1,6 @@
+{
+  "name": "GP.Graybox.PlayModeTests",
+  "references": ["GP.Graybox", "GP.Contracts", "UnityEngine.UI"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

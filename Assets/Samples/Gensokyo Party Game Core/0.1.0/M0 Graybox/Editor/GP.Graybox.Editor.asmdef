@@ -1,0 +1,6 @@
+{
+  "name": "GP.Graybox.Editor",
+  "references": ["GP.Domain", "GP.BoardAuthoring.Editor"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}

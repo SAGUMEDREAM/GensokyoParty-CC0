@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gensokyo Party</title>
+<style>
+  :root { color-scheme: dark; font: 16px system-ui, sans-serif; color: #f0f6ee; background: #172629; }
+  body { max-width: 32rem; margin: 3rem auto; padding: 0 1rem; }
+  form, #actions { display: flex; align-items: end; flex-wrap: wrap; gap: .6rem; }
+  label { display: grid; gap: .35rem; flex-grow: 1; }
+  input, button { box-sizing: border-box; padding: .7rem; font: inherit; border-radius: .4rem; border: 1px solid #557275; }
+  button { color: #152528; background: #75d3c9; cursor: pointer; }
+  button:disabled { opacity: .55; cursor: default; }
+  #events, #status { color: #c0d5cc; }
+</style>
+<main>
+  <h1>Gensokyo Party</h1>
+  <form id="connect">
+    <label>Session credential<input id="credential" type="password" autocomplete="off" required></label>
+    <button>Connect</button>
+  </form>
+  <p id="status" role="status">Disconnected</p>
+  <button id="reconnect" hidden>Reconnect</button>
+  <h2 id="turn" hidden></h2>
+  <ul id="seats"></ul>
+  <div id="actions"></div>
+  <p id="events" aria-live="polite"></p>
+</main>
+<script>
+  const connect = document.querySelector('#connect');
+  const input = document.querySelector('#credential');
+  const reconnect = document.querySelector('#reconnect');
+  const status = document.querySelector('#status');
+  const turn = document.querySelector('#turn');
+  const seats = document.querySelector('#seats');
+  const actions = document.querySelector('#actions');
+  const events = document.querySelector('#events');
+  const pageNonce = Array.from(crypto.getRandomValues(new Uint8Array(8)), byte => byte.toString(16).padStart(2, '0')).join('');
+  let actionNumber = 0;
+  let socket, credential, state;
+
+  connect.addEventListener('submit', event => {
+    event.preventDefault();
+    if (socket?.readyState <= WebSocket.OPEN) return;
+    credential = input.value.trim();
+    input.value = '';
+    state = null;
+    start(false);
+  });
+  reconnect.addEventListener('click', () => start(true));
+
+  function start(resume) {
+    reconnect.hidden = true;
+    status.textContent = 'Connecting';
+    socket = new WebSocket(`ws://${location.host}/ws`);
+    socket.addEventListener('open', () => {
+      const request = { v: 0, kind: resume ? 'RECONNECT' : 'AUTH', credential };
+      if (resume) request.lastRevision = state.view.revision;
+      socket.send(JSON.stringify(request));
+    });
+    socket.addEventListener('message', event => {
+      const message = JSON.parse(event.data);
+      if (message.kind === 'STATE') {
+        state = message;
+        status.textContent = message.own ? `Seat ${message.own.seatId}` : 'Spectating';
+        turn.hidden = false;
+        turn.textContent = `Seat ${message.view.activeSeatId} to play`;
+        seats.replaceChildren(...message.view.seats.map(seat => text('li', `${seat.seatId} · ${seat.nodeId}`)));
+        events.textContent = message.events.map(describe).filter(Boolean).join(' · ');
+        renderActions(message.own?.legalActions ?? []);
+      } else if (message.kind === 'REJECT') {
+        events.textContent = message.code;
+        renderActions(message.legalActions);
+      }
+    });
+    socket.addEventListener('close', () => {
+      status.textContent = 'Disconnected';
+      reconnect.hidden = !state;
+      renderActions([]);
+    });
+  }
+
+  function renderActions(legal) {
+    actions.replaceChildren(...legal.map(action => {
+      const button = text('button', action.type === 'ROLL' ? 'Roll dice' : `Choose ${action.edgeId}`);
+      button.addEventListener('click', () => {
+        const frame = { v: 0, kind: 'ACTION', actionId: `${pageNonce}-${++actionNumber}`, turnId: state.view.turnId,
+          revision: state.view.revision, type: action.type };
+        if (action.edgeId) frame.edgeId = action.edgeId;
+        if (socket?.readyState !== WebSocket.OPEN) return;
+        actions.querySelectorAll('button').forEach(control => { control.disabled = true; });
+        socket.send(JSON.stringify(frame));
+      });
+      return button;
+    }));
+  }
+
+  function text(tag, value) {
+    const element = document.createElement(tag);
+    element.textContent = value;
+    return element;
+  }
+
+  function describe(event) {
+    if (event.kind === 'Rolled') return `Seat ${event.seatId} rolled ${event.dice}`;
+    if (event.kind === 'Landed') return `Seat ${event.seatId} landed on ${event.nodeId}`;
+    return '';
+  }
+</script>
+</html>

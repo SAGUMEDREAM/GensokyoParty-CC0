@@ -1,0 +1,8 @@
+from pathlib import Path
+p=Path('Shared/com.gensokyo.gamecore/Runtime/Play01/Play01Game.cs');s=p.read_text(encoding='utf-8-sig').replace('(seat%2-.5f)*.48f,.16f,(seat/2-.5f)*.4f','(seat%2-.5f)*(Map02?1.2f:.48f),Map02?.85f:.16f,(seat/2-.5f)*(Map02?1.2f:.4f)');p.write_text(s,encoding='utf-8')
+p=Path('Shared/com.gensokyo.gamecore/Runtime/Play01/Play01Map02.cs');s=p.read_text(encoding='utf-8-sig').replace('18+side*2,2.4f,-3','18+side*2,2.4f,-5').replace('18,4.5f,-3','18,4.5f,-5').replace('18,3.6f,-3','18,3.6f,-5');s=s.replace('labelLayer.gameObject.SetActive(false);','''labelLayer.gameObject.SetActive(false);
+ foreach(var panel in frame.GetComponentsInChildren<Image>()){if(panel.sprite==null)panel.color=panel.GetComponent<Button>()!=null?new Color(.57f,.22f,.24f):new Color(.94f,.93f,.86f,.97f);}
+''');s=s.replace('for(int i=0;i<12;i++){var p=', '''Part("Dirt patch",PrimitiveType.Cylinder,new Vector3(30,-.02f,-8),new Vector3(8,.03f,6),new Color(.62f,.53f,.38f));
+ Part("Bridge deck",PrimitiveType.Cube,new Vector3(10,.1f,37),new Vector3(5,.25f,2.4f),new Color(.45f,.31f,.21f));for(int j=-1;j<=1;j+=2)Part("Bridge rail",PrimitiveType.Cube,new Vector3(10,1,37+j),new Vector3(5,.16f,.14f),new Color(.57f,.24f,.19f));
+ for(int i=0;i<12;i++){var p=''' );p.write_text(s,encoding='utf-8')
+p=Path('Assets/GensokyoM0Automation/Editor/Map02Production.cs');s=p.read_text(encoding='utf-8-sig').replace('EditorApplication.isPlaying=true;','var type=Type.GetType("UnityEditor.GameView,UnityEditor");if(type!=null){var v=EditorWindow.GetWindow(type);v.maximized=true;v.Focus();}EditorApplication.isPlaying=true;');p.write_text(s,encoding='utf-8')

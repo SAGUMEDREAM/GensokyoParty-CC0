@@ -1,0 +1,40 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: CC0-1.0 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="gp-authority" content="unity">
+  <base href="/portrait/">
+  <title>东方幻想巡游 · 舞台私屏</title>
+  <link rel="stylesheet" href="preview.css">
+  <script src="preview.js" defer></script>
+</head>
+<body>
+<main class="phone">
+  <header><span id="round">东方幻想巡游</span><strong id="timer">准备中</strong></header>
+  <section class="seats" aria-label="四席渐隐立绘与公开战况"></section>
+  <section class="world" aria-label="36格棋盘交互示意">
+    <img id="live-board" alt="正在接入同局Unity三维棋盘" hidden>
+    <svg id="board" viewBox="0 0 400 300" role="img" aria-label="棋盘" hidden></svg>
+    <span class="place" id="place">博丽神社</span>
+    <span class="world-note">大屏同局 · 实时棋盘</span>
+    <div class="camera"><button id="map" type="button">全图</button><button id="follow" type="button">跟随</button><button id="settings" type="button" aria-label="打开试玩设置">设置</button></div>
+    <div class="public-die" id="public-die" hidden></div>
+  </section>
+  <section class="decision" aria-label="当前决定">
+    <div class="self"><strong id="identity">连接舞台主机</strong><span id="resources"></span></div>
+    <div id="content" class="content" aria-live="polite"></div>
+  </section>
+  <nav class="bottom" aria-label="本席私有信息">
+    <button id="hand" type="button">手牌</button><button id="skill" type="button">角色技能</button><button id="shops" type="button">我的商铺</button>
+  </nav>
+  <footer><span>幻想乡舞台大富翁</span><span>四人 · 十二轮</span></footer>
+  <dialog id="drawer">
+    <div class="drawer-head"><h2 id="drawer-title"></h2><button id="close" type="button">收起</button></div>
+    <div id="drawer-body"></div>
+  </dialog>
+</main>
+</body>
+</html>

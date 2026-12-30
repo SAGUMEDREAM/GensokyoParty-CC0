@@ -1,0 +1,4 @@
+{
+  "name": "GP.Graybox",
+  "references": ["GP.Domain", "GP.Contracts", "GP.Session", "Unity.InputSystem", "UnityEngine.UI"]
+}

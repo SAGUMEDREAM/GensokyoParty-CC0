@@ -1,0 +1,13 @@
+Library/
+Temp/
+Logs/
+Builds/
+UserSettings/
+**/bin/
+**/obj/
+**/__pycache__/
+Assets/_Recovery*
+Assets/GensokyoPartyMap02/Recovery*
+.env
+*.keystore
+*.pfx

@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64e4837b615031243b6fdbb7ff2dcfad, type: 3}
+  m_Name: Play01Art
+  m_EditorClassIdentifier: GP.Play01::GP.Play01.Play01Art
+  Font: {fileID: 11400000, guid: 52399780081dbb849a80da3f633e008f, type: 2}
+  LitMaterial: {fileID: 2100000, guid: cdcceb210f5e1df4b8c0f93cb8a48346, type: 2}
+  UnlitMaterial: {fileID: 2100000, guid: 4ee2caccc661ded48ae3c2842f160078, type: 2}
+  TokenMaterial: {fileID: 2100000, guid: b947c120e9da1ce48a74dff2c7f0777f, type: 2}
+  Chibis:
+  - {fileID: 21300000, guid: e9beeecbd9b07754e95367d9778a6c38, type: 3}
+  - {fileID: 21300000, guid: 5b973d7885cf46a45a0e12b6be57fd44, type: 3}
+  - {fileID: 21300000, guid: 72f390bd21f303b4ba338122e8bd1274, type: 3}
+  - {fileID: 21300000, guid: fb797450ffa18334e8badc0447a26cbe, type: 3}
+  - {fileID: 21300000, guid: 44dda22d3cd96fc4db284149955b623e, type: 3}
+  - {fileID: 21300000, guid: 3c952ee9313feb845bade59813b37114, type: 3}
+  - {fileID: 21300000, guid: 78a229e992501314dae312c27c9ef544, type: 3}
+  - {fileID: 21300000, guid: 1d24faa1b6a01734288ace9cd8eebec6, type: 3}
+  Portraits:
+  - {fileID: 21300000, guid: 19a473b44464f4f4c9d04287aaba7d7e, type: 3}
+  - {fileID: 21300000, guid: 544c34055425a7c4e8c23d54594daca2, type: 3}
+  - {fileID: 21300000, guid: dfa4b523923029942b20e0b2bade74f3, type: 3}
+  - {fileID: 21300000, guid: 23247c8da1bb1bf468fa16994c7e0ba1, type: 3}
+  - {fileID: 21300000, guid: 0353c91024020ff46958626cf93e9700, type: 3}
+  - {fileID: 21300000, guid: 7c936fff3ea35034fb1def0b056f616f, type: 3}
+  - {fileID: 21300000, guid: bce4f7581ebb86345b8cd81d86641f9c, type: 3}
+  - {fileID: 21300000, guid: 665a050fc06430c4eaca29c816c20c29, type: 3}
+  Dice:
+  - {fileID: 21300000, guid: 61568963e92421448935a6a0d83d98ab, type: 3}
+  - {fileID: 21300000, guid: 0983c75027fc43041aae69396d68d34c, type: 3}
+  - {fileID: 21300000, guid: efd88c017b2d0614c88ee51304057e17, type: 3}
+  - {fileID: 21300000, guid: ee48db7ebed1b0b46b6a7feee407674c, type: 3}
+  - {fileID: 21300000, guid: 58784df602c23a54b98775c9ffc7d2bf, type: 3}
+  - {fileID: 21300000, guid: 7711318df2b59dd45a8d70e15c8bd3ed, type: 3}
+  ModelIds:
+  - bamboo-clump
+  - bamboo-forest
+  - bridge
+  - fountain
+  - hakurei-shrine
+  - human-village
+  - level-1
+  - level-2
+  - level-3
+  - magic-forest
+  - myouren-temple
+  - netherworld
+  - old-hell
+  - ownership-flag
+  - pine-tree
+  - road
+  - scarlet-mansion
+  - stone-lantern
+  - torii
+  - youkai-mountain
+  Models:
+  - {fileID: 6703511517198815593, guid: b2b98666c1dc37c44b87a802c4f5b5ba, type: 3}
+  - {fileID: 8862323054859677901, guid: b3ec54c39b7f5eb45ad861520143ae73, type: 3}
+  - {fileID: 184279375275235703, guid: 9b46bc8b9cda14440a86a1514cdf69af, type: 3}
+  - {fileID: 5661443096306320516, guid: 54ca8aa195f02e64da2b87895907017b, type: 3}
+  - {fileID: 5046172930471383680, guid: 10461e23228363347ae7a2e1e651b40c, type: 3}
+  - {fileID: 6100672501323618846, guid: 878c7ec3be0e257449297c844f8c872c, type: 3}
+  - {fileID: 6574315029759811401, guid: 140cdc77a9462c84b8a4e655085975c1, type: 3}
+  - {fileID: 1094513646370024674, guid: 1ebc781db5cc75046a75801bcfbf16d8, type: 3}
+  - {fileID: 7723721673997425519, guid: fbf5d6c5af7a52743a683a668fe6f330, type: 3}
+  - {fileID: 3233837240194835765, guid: 2ecfce39ffd427d4ca0d53994f9739b8, type: 3}
+  - {fileID: 2248425847959484572, guid: 34633f167987b9f4b8aca4267da95da6, type: 3}
+  - {fileID: 3000638192964846788, guid: 1220ec81621b67941b7e8e760430a579, type: 3}
+  - {fileID: 4415886956570267055, guid: a16ed12de7f88124d95476d3a85491d7, type: 3}
+  - {fileID: 1883904500600673153, guid: 5b4647da39d36bb4096d0319e01c32bb, type: 3}
+  - {fileID: 7394018544176741169, guid: 589b0ba5c2b77634d8e1b5db6ebbaf2c, type: 3}
+  - {fileID: 8292714969682481237, guid: 71686dc1744973743b7ae610dc78780f, type: 3}
+  - {fileID: 2995586013282154386, guid: c25616f3c30c2044eb1cb4919db2eb8b, type: 3}
+  - {fileID: 4724199130285331787, guid: 6568ed3c4fa81244e9dbb77af14d7d72, type: 3}
+  - {fileID: 5698010225328110856, guid: 0e0dfa296af3eb54e9ab33d2c6d496bf, type: 3}
+  - {fileID: 1045824678464245411, guid: 52be00d2ded40aa4395b9f75450f422d, type: 3}
+  AudioIds:
+  - board-daylight-loop
+  - click
+  - event
+  - move
+  - purchase
+  - rent
+  - roll
+  - skill
+  - upgrade
+  - victory
+  - warning
+  Audio:
+  - {fileID: 8300000, guid: 38f45bfa97d32f141a19fa78765da2a5, type: 3}
+  - {fileID: 8300000, guid: 584c793bb05fa994385a1312ea812126, type: 3}
+  - {fileID: 8300000, guid: d274373d1b7a2dd499797005165bd0da, type: 3}
+  - {fileID: 8300000, guid: de8c78953bdce59439b6e0ca62d7f431, type: 3}
+  - {fileID: 8300000, guid: 0623ad1c4af77634cafed2546deb6584, type: 3}
+  - {fileID: 8300000, guid: dc1d4c21565561b4890d7a3fc37b2a0e, type: 3}
+  - {fileID: 8300000, guid: 6ac1b960b92a5b4439561914234ba1ba, type: 3}
+  - {fileID: 8300000, guid: 94381cd18ad5f784bae11a5c421352f2, type: 3}
+  - {fileID: 8300000, guid: 2273334919f9c364c9a0bd822d3bba0e, type: 3}
+  - {fileID: 8300000, guid: 423fce18f90da4e46b615b816e78d197, type: 3}
+  - {fileID: 8300000, guid: 74b519938f55090499a2e42ab31944ef, type: 3}

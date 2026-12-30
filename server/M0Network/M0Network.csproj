@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../tests/M0Session/Session/GP.Session.csproj" />
+    <Content Include="../../tests/M0Graph/board-v1.json" Link="board-v1.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../controller/index.html" Link="controller/index.html" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
